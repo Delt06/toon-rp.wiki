@@ -9,4 +9,4 @@ Post-processing stack implements several image effects as a single full-screen d
 
 ## Effect List
 
-- [FXAA](./Anti-Aliasing#FXAA)
+- [FXAA](./Anti-Aliasing#fxaa)
