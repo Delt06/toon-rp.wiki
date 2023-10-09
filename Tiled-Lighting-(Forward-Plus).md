@@ -12,3 +12,7 @@ To enable Tiled Lighting in Toon RP:
 You can also configure the maximum number of lights that can be assigned to a tile: `Max Lights Per Tile`. Keep the number as low as possible to improve performance and video memory usage. However, reaching the limit in-game will introduce noticeable blocky artifacts.
 
 ![image](https://github.com/Delt06/toon-rp/assets/32465621/db613a1d-78f5-4e9d-a7e5-27c843ae6409)
+
+## Known Issues
+- Tiled Lighting does not support orthographic cameras yet [[#125](https://github.com/Delt06/toon-rp/issues/125)].
+- Having a crisp anti-aliased global ramp may introduce artifacts.
