@@ -9,7 +9,7 @@ Post-processing stack implements several image effects as a single full-screen d
 
 ## Effect List
 
-- [FXAA](../Anti‐Aliasing#fxaa)
+- [FXAA](https://github.com/Delt06/toon-rp/wiki/Anti‐Aliasing#fxaa)
 - Tone Mapping
 - Vignette
 - LUT
