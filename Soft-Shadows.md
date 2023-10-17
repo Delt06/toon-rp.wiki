@@ -33,3 +33,7 @@ It takes first 4 samples, and if all of them are either lit or shadowed, we assu
 ### Spread
 
 Controls the penumbra size. Higher values yield softer shadows.
+
+### Rotated Poisson Sampling Texture
+
+Stores random values used in the `Poisson Rotated` mode. Default texture should be sufficient, but if there is a need to get another, one can be generated via the built-in utility under `Window/Toon RP/Rotated Poisson Sampling Texture Generator`.
