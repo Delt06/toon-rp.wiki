@@ -5,7 +5,7 @@ The following graph types are implemented at the moment:
 - [Unlit](#unlit)
 - [Particles (Unlit)](#particles-unlit)
 
-###
+### Common Properties
 
 ### Default
 
