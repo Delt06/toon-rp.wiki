@@ -1,11 +1,17 @@
+##
+
 The following graph types are implemented at the moment:
 - [Default](#default)
 - [Unlit](#unlit)
 - [Particles (Unlit)](#particles-unlit)
 
+## How to Create
+
 To create a shader graph, right click in the `Project` window, select `Create/Shader Graph/Toon RP` and choose the required graph type.
 
-### Common Properties
+## Graph Settings and Properties
+
+### Shared
 
 This subsection lists properties used in all shader graph types provided by Toon RP.
 
