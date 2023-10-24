@@ -1,5 +1,3 @@
-## Options
-
 The following graph types are implemented at the moment:
 - [Default](#default)
 - [Unlit](#unlit)
