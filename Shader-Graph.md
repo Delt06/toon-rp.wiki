@@ -1,4 +1,6 @@
-##
+## Graph Types
+
+> ⚠️ Shader Graph is not yet fully supported. Some of the missing fuctionality can be found in the [Known Issues](#known-issues) section.
 
 The following graph types are implemented at the moment:
 - [Default](#default)
