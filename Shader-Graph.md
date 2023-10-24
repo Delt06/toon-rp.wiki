@@ -70,6 +70,24 @@ Fragment outputs:
 - `Soft Particles Distance` - how close to opaque geometry the fade should start
 - `Soft Particles Range` - the smoothness of the soft particles fade
 
+## Built-In Custom Nodes
+
+### Matcap
+
+![Matcap](https://github.com/Delt06/toon-rp/assets/32465621/eb1c8ec4-0362-442f-b6fd-e004344014d7)
+
+Computes UV and samples a matcap texture.
+
+Inputs:
+- `OriginalColor` - source albedo color. Used for blending with the resulting matcap color.
+- `MatcapTexture`
+- `MatcapTint` - additional color, which is multiplied with a `MatcapTexture` sample.
+- `MatcapUV_Tiling, MatcapUV_Offset`
+- `Blend` - a parameters used to blend between the `OriginalColor` and computed matcap color.
+
+Outputs:
+- `Out_Result`
+
 ## Known Issues
 
 Unsupported nodes:
