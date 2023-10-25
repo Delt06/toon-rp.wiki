@@ -2,15 +2,17 @@
 
 Toon RP allows controlling lighting ramp (smoothness and threshold) globally for all materials.
 
-There is a possibility for to specify custom ramps per-material with the `Override Ramp` material option.
+To specify a custom ramp per-material, use the `Override Ramp` material option.
 
+`Threshold` controls where the shadow should begin, `Smoothness` - how smooth should it be.
+Separate sets of the parameters are available for diffuse, specular, and rim lighting.
+
+The following global ramp modes are available:
 - [Default](#default)
 - [Crisp Anti-Aliased](#crisp-anti-aliased)
 - [Texture](#texture)
 
 ### Default
-
-`Threshold` controls where the shadow should begin, `Smoothness` - how smooth should it be.
 
 ![Default Ramp](https://github.com/Delt06/toon-rp/assets/32465621/84a6554b-db7d-4931-bd49-a823d847feac)
 
