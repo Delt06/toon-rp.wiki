@@ -1,4 +1,6 @@
-Welcome to the Toon RP wiki!
+Welcome to the Toon RP Wiki!
+
+You can navigate it using the sidebar on the right.
 
 ## Installation
 
