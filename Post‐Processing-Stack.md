@@ -10,7 +10,32 @@ Post-processing stack implements several image effects as a single full-screen d
 ## Effect List
 
 - [FXAA](https://github.com/Delt06/toon-rp/wiki/Anti‐Aliasing#fxaa)
-- Tone Mapping
-- Vignette
-- LUT
-- Film Grain
+- [Tone Mapping](#tone-mapping)
+- [Vignette](#vignette)
+- [LUT](#lut)
+- [Film Grain](#film-grain)
+
+### Tone Mapping
+
+Maps HDR colors into a more visually suitable range. 
+
+Uses an exponential function:
+$$
+X_{out}=1-e^{-X_{in} \times exposure}
+$$
+
+### Vignette
+
+Darkens corners of a picture.
+
+### LUT
+
+LUTs (Lookup Tables) apply applying a predefined filter to an image.
+By default, it uses the `Default LUT` (neutral) filter, which can be used as a reference for the layout, format, and filtering modes required for LUTs.
+
+### Film Grain
+
+Applies a noise pattern to a picture.
+Toon RP comes with two built-in noise textures: `FilmGrain` and `FilmGran_LowSaturation`.
+
+The effect only applies to dark parts of the image, the threshold can be controlled via the `Luminance Threshold` parameter.
