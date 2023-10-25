@@ -17,5 +17,5 @@
 **Post-Processing**
 - [Post-Processing Stack](./Post‐Processing-Stack)
 - [Bloom](./Bloom)
-- [Screen-Space Outline](./Screen-Space-Outline)
+- [Screen-Space Outline](./Screen‐Space-Outline)
 - [Sharpen](./Sharpen)
