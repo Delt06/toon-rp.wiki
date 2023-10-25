@@ -25,6 +25,8 @@ $$
 X_{out}=1-e^{-X_{in} \times exposure}
 $$
 
+![Tone Mapping](https://github.com/Delt06/toon-rp/assets/32465621/47ac9d19-e46c-436b-98ac-1191aeb10922)
+
 ### Vignette
 
 Darkens corners of a picture.
