@@ -2,6 +2,7 @@
 - [Installation](./Home) 
 
 **Lighting and Shadows**
+- [Global Ramp](./Global-Ramp)
 - [Soft Shadows](./Soft-Shadows)
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
 
