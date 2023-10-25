@@ -10,5 +10,8 @@
 - [Anti-Aliasing](./Anti‐Aliasing)
 - [Render-Scale](./Render-Scale)
 
+**Making Custom Shaders**
+- [Shader Graph](./Shader-Graph)
+
 **Post-Processing**
 - [Post-Processing Stack](./Post‐Processing-Stack)
