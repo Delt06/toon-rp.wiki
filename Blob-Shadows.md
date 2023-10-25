@@ -19,7 +19,7 @@ For shadow receivers' materials:
 - Ensure they use `Toon RP/Default`, `Toon RP/Default (Lite)`, or a `Default` type graph shaders.
 - Enable `Receive Blob Shadows`.
 
-> ⚠️ Warning: an object should not cast and receive blob shadows at the same time as this would cause full self-shadowing.
+> ⚠️ Warning: an object should not cast and receive blob shadows at the same time as this causes full self-shadowing.
 
 ### 3. Preparing Casters
 
