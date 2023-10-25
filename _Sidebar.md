@@ -7,6 +7,7 @@
 
 - [Global Ramp](./Global-Ramp)
 - [Soft Shadows](./Soft-Shadows)
+- [Additional Lights](./Additional-Lights)
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
 
 <u>**Render Quality**</u>

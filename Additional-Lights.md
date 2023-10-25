@@ -1,0 +1,26 @@
+Apart from the main light, Toon RP supports additional (point) lights.
+
+## Setup
+
+In the Toon RP pipeline asset `Camera Renderer` section, find `Additional Lights` and set it to either `Per Pixel` or `Per Vertex`.
+
+## Modes
+
+### Per Pixel
+
+Calculated in the pixel shader using the same diffuse ramp as the main light (global or overridden).
+
+[[picture]]
+
+### Per Vertex
+
+Calculated in the vertex shader and passed to the pixel shader as an varying (interpolated) value. It uses a basic Lambertian lighting model.
+
+The accuracy of this method is highly dependent on the polygon density of rendered geometry and is, generally, much lower than in `Per Pixel`. However, this makes `Per Vertex` significantly more performant.
+
+[[picture]]
+
+## Limitations
+
+- Only points lights are supported.
+- Additional lights do not support shadows.
