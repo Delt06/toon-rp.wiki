@@ -8,6 +8,7 @@
 
 **Render Quality**
 - [Anti-Aliasing](./Anti‐Aliasing)
+- [Render-Scale](./Render-Scale)
 
 **Post-Processing**
 - [Post-Processing Stack](./Post‐Processing-Stack)
