@@ -1,3 +1,6 @@
+## Getting Started
+- [Installation](./Home) 
+
 ## Lighting and Shadows 
 
 - [Soft Shadows](./Soft-Shadows)
