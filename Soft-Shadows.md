@@ -1,5 +1,7 @@
 Soft Shadows can be enabled in the pipeline asset: `Shadows/VSM/Soft Shadows`.
 
+> 📝 Note: Soft Shadows are only avaible when VSM Blur is turned off.
+
 ## Options
 
 ### Quality
