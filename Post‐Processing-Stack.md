@@ -38,7 +38,10 @@ Darkens corners of a picture.
 LUTs (Lookup Tables) apply applying a predefined filter to an image.
 By default, it uses the `Default LUT` (neutral) filter, which can be used as a reference for the layout, format, and filtering modes required for LUTs.
 
-![LUT](https://github.com/Delt06/toon-rp/assets/32465621/0102374f-8bf6-45f5-85ff-542a93259706)
+![LUT_Neutral](https://github.com/Delt06/toon-rp/assets/32465621/0102374f-8bf6-45f5-85ff-542a93259706)
+
+
+![LUT](https://github.com/Delt06/toon-rp/assets/32465621/ff1a6975-2a45-4495-98ef-d6be4b225b69)
 
 ### Film Grain
 
