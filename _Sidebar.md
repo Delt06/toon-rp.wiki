@@ -1,21 +1,26 @@
-**Getting Started**
-- [Installation](./Home) 
+<u>**Getting Started**</u>
+
+- [Installation](./Home)
 - [Built-In Shaders](./Built-In-Shaders)
 
-**Lighting and Shadows**
+<u>**Lighting and Shadows**</u>
+
 - [Global Ramp](./Global-Ramp)
 - [Soft Shadows](./Soft-Shadows)
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
 
-**Render Quality**
+<u>**Render Quality**</u>
+
 - [Anti-Aliasing](./Anti‐Aliasing)
 - [Render Scale](./Render-Scale)
 
-**Post-Processing**
+<u>**Post-Processing**</u>
+
 - [Post-Processing Stack](./Post‐Processing-Stack)
 - [Bloom](./Bloom)
 - [Screen-Space Outline](./Screen‐Space-Outline)
 - [Sharpen](./Sharpen)
 
-**Making Custom Shaders**
+<u>**Making Custom Shaders**</u>
+
 - [Shader Graph](./Shader-Graph)
