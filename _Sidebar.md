@@ -2,6 +2,7 @@
 
 - [Installation](./Home)
 - [Built-In Shaders](./Built-In-Shaders)
+- [General Limitations](./General-Limitations)
 
 <u>**Lighting and Shadows**</u>
 
