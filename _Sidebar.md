@@ -1,5 +1,6 @@
 **Getting Started**
 - [Installation](./Home) 
+- [Built-In Shaders](./Built-In-Shaders)
 
 **Lighting and Shadows**
 - [Global Ramp](./Global-Ramp)
