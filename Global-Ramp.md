@@ -35,3 +35,13 @@ Example:
 ![HandDrawnRamp](https://github.com/Delt06/toon-rp/assets/32465621/af7d9617-13d7-4b68-a020-a110bc24e22f)
 
 ![Ramp Texture](https://github.com/Delt06/toon-rp/assets/32465621/b180659a-da28-4c87-a374-375439725c5a)
+
+## Ramp Generation Utility
+
+To simplify ramp texture creation, Toon RP comes with a utility to generate basic ramp textures. It is located in `Window/Toon RP/Ramp Generation Utility`.
+
+Ramps are defined via the default Unity gradient editor. 
+
+> Tip: crisp ramps are easier to construct using the `Fixed` gradient mode (as upposed to `Blend`).
+
+![Ramp Generation Utility](https://github.com/Delt06/toon-rp/assets/32465621/ead8089b-5b27-4447-a846-7d4561d8413c)
