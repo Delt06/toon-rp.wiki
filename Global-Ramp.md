@@ -42,6 +42,6 @@ To simplify ramp texture creation, Toon RP comes with a utility to generate basi
 
 Ramps are defined via the default Unity gradient editor. 
 
-> Tip: crisp ramps are easier to construct using the `Fixed` gradient mode (as upposed to `Blend`).
+> 💡 Tip: crisp ramps are easier to construct using the `Fixed` gradient mode (as upposed to `Blend`).
 
 ![Ramp Generation Utility](https://github.com/Delt06/toon-rp/assets/32465621/ead8089b-5b27-4447-a846-7d4561d8413c)
