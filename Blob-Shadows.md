@@ -4,7 +4,7 @@ Because of their perspective, a high-quality picture can be achieved with a very
 
 > 📝 Note: Blob Shadows support shadow ramp and pattern specified in the Toon RP pipeline asset.
 
-[[Picture]]
+![Blob Shadows](https://github.com/Delt06/toon-rp/assets/32465621/9890917d-512e-4cb9-b50a-8cdd7de2c611)
 
 ## Setup
 
@@ -35,10 +35,10 @@ Blob shadow modes define how blobs should blend with one another on intersection
 
 ### Default
 
-[[Picture]]
+![Default Mode](https://github.com/Delt06/toon-rp/assets/32465621/28147db7-4b3f-4ca9-a156-183dd0e5cab3)
 
 ### Meta Balls
 
 Shadows "merge" when getting close.
 
-[[Picture]]
+![Meta Balls Mode](https://github.com/Delt06/toon-rp/assets/32465621/902922a4-6dc9-422b-8fbd-901dc5eb4956)
