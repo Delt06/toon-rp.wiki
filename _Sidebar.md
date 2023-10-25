@@ -16,4 +16,5 @@
 
 **Post-Processing**
 - [Post-Processing Stack](./Post‐Processing-Stack)
+- [Bloom](./Bloom)
 - [Sharpen](./Sharpen)
