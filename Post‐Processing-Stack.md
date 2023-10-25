@@ -20,6 +20,7 @@ Post-processing stack implements several image effects as a single full-screen d
 Maps HDR colors into a more visually suitable range. 
 
 Uses an exponential function:
+
 $$
 X_{out}=1-e^{-X_{in} \times exposure}
 $$
