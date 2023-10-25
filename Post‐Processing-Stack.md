@@ -17,7 +17,7 @@ Post-processing stack implements several image effects as a single full-screen d
 
 ### Tone Mapping
 
-Maps HDR colors into a more visually suitable range. 
+Maps HDR colors into a more visually suitable range.
 
 Uses an exponential function:
 
