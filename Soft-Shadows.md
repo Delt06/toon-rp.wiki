@@ -13,7 +13,7 @@ Soft Shadows can be enabled in the pipeline asset: `Shadows/VSM/Soft Shadows`.
 - `Poisson Stratified` - each sample's disk value is picked at random. Requires strong anti-aliasing to mask noise.
 - `Poisson Rotated` - samples from a Poisson disk are randomly rotated. Typically provides best results: no banding and less noise.
 
-> Note: samples of Poisson disk are uniformly distributed and form a naturally looking pattern.
+> 📝 Note: samples of Poisson disk are uniformly distributed and form a naturally looking pattern.
 
 ![image](https://github.com/Delt06/toon-rp/assets/32465621/cb31015f-06e2-49f8-a915-9b48b337ec97)
 
@@ -28,7 +28,7 @@ Example outputs of each mode ([Temporal AA](https://github.com/Delt06/toon-rp/wi
 Early Bail is based on the assumption that the majority of pixels are either fully lit or shadowed.
 It takes first 4 samples, and if all of them are either lit or shadowed, we assume that the rest will be the same, and skip the remaining samples.
 
-> Note: it can introduce artifacts with high `Spread` values.
+> 📝 Note: it can introduce artifacts with high `Spread` values.
 
 ### Spread
 

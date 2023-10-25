@@ -28,7 +28,7 @@ Specifies the ramp as a greyscale texture, which allows to specify various numbe
 
 In addition, one can make it vary along the vertical axis. By default, UV is used to compute the vertical position along the ramp, but the source can be arbitrary in a [Shader Graph](./Shader-Graph).
 
-> Note: `Texture` mode also affects specular and rim lighting. Specular and rim ramp parameters (`Threshold` and `Smoothness`) serve as way to control the ramp for specular and rim separately and more precisely.
+> 📝 Note: `Texture` mode also affects specular and rim lighting. Specular and rim ramp parameters (`Threshold` and `Smoothness`) serve as way to control the ramp for specular and rim separately and more precisely.
 
 Example:
 
