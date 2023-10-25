@@ -14,7 +14,7 @@ The following global ramp modes are available:
 
 ### Default
 
-![Default Ramp](https://github.com/Delt06/toon-rp/assets/32465621/84a6554b-db7d-4931-bd49-a823d847feac)
+![Default Ramp](https://github.com/Delt06/toon-rp/assets/32465621/006d78f2-c6da-44fa-87a4-7e2e3be3dc77)
 
 ### Crisp Anti-Aliased
 
