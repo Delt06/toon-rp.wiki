@@ -31,10 +31,14 @@ $$
 
 Darkens corners of a picture.
 
+![Vignette](https://github.com/Delt06/toon-rp/assets/32465621/8a964208-17a0-4584-b1eb-61981ca5af6f)
+
 ### LUT
 
 LUTs (Lookup Tables) apply applying a predefined filter to an image.
 By default, it uses the `Default LUT` (neutral) filter, which can be used as a reference for the layout, format, and filtering modes required for LUTs.
+
+![LUT](https://github.com/Delt06/toon-rp/assets/32465621/0102374f-8bf6-45f5-85ff-542a93259706)
 
 ### Film Grain
 
@@ -42,3 +46,5 @@ Applies a noise pattern to a picture.
 Toon RP comes with two built-in noise textures: `FilmGrain` and `FilmGran_LowSaturation`.
 
 The effect only applies to dark parts of the image, the threshold can be controlled via the `Luminance Threshold` parameter.
+
+![Film Grain](https://github.com/Delt06/toon-rp/assets/32465621/9779a233-49cd-4d87-a661-fe7a2d4838b8)
