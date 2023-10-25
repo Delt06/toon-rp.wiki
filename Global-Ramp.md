@@ -12,21 +12,24 @@ There is a possibility for to specify custom ramps per-material with the `Overri
 
 `Threshold` controls where the shadow should begin, `Smoothness` - how smooth should it be.
 
-[picture]
+![Default Ramp](https://github.com/Delt06/toon-rp/assets/32465621/84a6554b-db7d-4931-bd49-a823d847feac)
 
 ### Crisp Anti-Aliased
 
 Makes the shadow crisp as with zero `Smoothness`, but prevents aliasing artifacts.
 
-[picture]
+![Crisp Anti-Aliased Ramp](https://github.com/Delt06/toon-rp/assets/32465621/4313ddfc-a544-4f83-a31d-0a856193e163)
 
 ### Texture
 
 Specifies the ramp as a greyscale texture, which allows to specify various number steps, varying smoothness, etc.
 
-In addition, one can make it vary along the vertical axis. By default, UV is used compute the vertical position along the ramp, but the source can be arbitrary in a [Shader Graph](./Shader-Graph).
+In addition, one can make it vary along the vertical axis. By default, UV is used to compute the vertical position along the ramp, but the source can be arbitrary in a [Shader Graph](./Shader-Graph).
 
-[ramp picture]
+> Note: `Texture` mode also affects specular and rim lighting. Specular and rim ramp parameters (`Threshold` and `Smoothness`) serve as way to control the ramp for specular and rim separately and more precisely.
 
+Example:
 
-[picture]
+![HandDrawnRamp](https://github.com/Delt06/toon-rp/assets/32465621/af7d9617-13d7-4b68-a020-a110bc24e22f)
+
+![Ramp Texture](https://github.com/Delt06/toon-rp/assets/32465621/b180659a-da28-4c87-a374-375439725c5a)
