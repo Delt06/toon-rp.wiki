@@ -2,7 +2,7 @@ Apart from the main light, Toon RP supports additional (point) lights.
 
 ## Setup
 
-In the Toon RP pipeline asset `Camera Renderer` section, find `Additional Lights` and set it to either `Per Pixel` or `Per Vertex`.
+In the Toon RP pipeline asset's `Camera Renderer` section, find `Additional Lights` and set it to either `Per Pixel` or `Per Vertex`.
 
 ## Modes
 
