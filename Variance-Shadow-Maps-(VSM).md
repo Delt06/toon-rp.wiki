@@ -4,7 +4,7 @@ Variance Shadow Maps (VSM) is an alternative to [Percentage-Closer Filtering (PC
 
 While PCF works by sampling the shadow map multiple times and averaging the result during lighting computation, VSM blurs the shadow map as a whole. Thus, VSM does not require any complex sampling during the main geometry pass.
 
-Generally, VSM is more expensive, but since it requires less resolution for fight aliasing, it can sometimes be preferred over traditional shadow mapping.
+Generally, VSM is more expensive. But since it requires less resolution for fight aliasing, it can sometimes be preferred over traditional shadow mapping.
 
 > ⚠️ Warning: VSM requires a valid background for proper blurring. Make sure to add a shadow-casting ground mesh. 
 
