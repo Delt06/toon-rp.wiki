@@ -21,6 +21,8 @@ Screen-Space Outline can work in two modes:
 
 ## Effect
 
+![Screen-Space Outline](https://github.com/Delt06/toon-rp/assets/32465621/ae4ea40c-04cc-4cc3-b062-5fe5f2547802)
+
 ### Filters
 
 The outlines are applied using an edge detection algorithm. Edges can be detected based on scene color, depth, and normals. Multiple filters can be enabled at the same time.
