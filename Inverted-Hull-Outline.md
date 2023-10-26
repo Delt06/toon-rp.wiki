@@ -5,3 +5,6 @@
 
 ## Effect
 
+![Inverted Hull Outline](https://github.com/Delt06/toon-rp/assets/32465621/fdd097ac-1b87-4170-a758-895ee3cf2a23)
+
+TODO...
