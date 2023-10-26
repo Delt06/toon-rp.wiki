@@ -91,7 +91,7 @@ Sometimes a solution might be as simple as smoothing normals in Unity: in import
 
 This, however, alters the lighting the model receives, which might not be acceptable. To solve this, we can write smoothed normals to a different vertex attribute (UV2 or Tangents). This way we get both the original lighting and perfectly smooth normals. 
 
-> 📝 Note: Tangents should be used for skinned meshes, since Unity computes them as well during skinning (thus, we will have correct normals even after applying bone animation). This, however, interferes with normal mapping since it also required tangents. A more universal solution is to create a [Shader Graph](./Shader-Graph), where 
+> 📝 Note: Tangents should be used for skinned meshes, since Unity computes them as well during skinning (thus, we will have correct normals even after applying bone animation). This, however, interferes with normal mapping since it also required tangents. A more universal solution is to create a [Shader Graph](./Shader-Graph), which computes tangent vectors for normal mapping procedurally. However, it your game does not use normal maps, this is not necessary.
 
 Toon RP provides two ways to do it:
 
