@@ -7,6 +7,8 @@ In a nutshell, it splits the screen into small tiles (16x16 pixels in case of To
 
 This is done in compute shaders, therefore your target platforms must support them (see [the official documentation page](https://docs.unity3d.com/Manual/class-ComputeShader.html)) to verify support.
 
+![Tiled Lighting](https://github.com/Delt06/toon-rp/assets/32465621/47bca81b-d11f-4e65-9f5f-665ff8c76e1d)
+
 ## Setup
 
 To enable Tiled Lighting in Toon RP:
