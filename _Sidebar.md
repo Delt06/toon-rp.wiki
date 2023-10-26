@@ -7,6 +7,8 @@
 <u>**Lighting and Shadows**</u>
 
 - [Global Ramp](./Global-Ramp)
+- [Shadows](./Shadows)
+- [Variance Shadow Maps (VSM)](./Variance-Shadow-Maps-(VSM))
 - [Soft Shadows](./Soft-Shadows)
 - [Additional Lights](./Additional-Lights)
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
