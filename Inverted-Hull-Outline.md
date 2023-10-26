@@ -120,5 +120,20 @@ Specify the mesh, smoothing angle, channel, click `Compute Smoothed Normals`, an
 
 ## Vertex Color Paint
 
+To start painting vertex color: 
+
+- Create an asset: `Create/Toon RP/Vertex Color Paint`;
+- Specify the mesh;
+- Click `Open Editor`.
+
+This will open an Editor window with an ability to color, move, rotate, clear, and save the model.
+
+Controls:
+- Hold <kbd>Right Mouse Button</kbd> and move the mouse to rotate the camera;
+- Hold <kbd>Right Mouse Button</kbd> and press <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to move the camera;
+- Click the arrow buttons to rotate 90 degrees along different axes;
+- Click <kbd>Save</kbd> to save and update to mesh asset. 
+
+![Vertex Color Paint](https://github.com/Delt06/toon-rp/assets/32465621/d6919f43-d616-4a14-880b-ad8bbfa8eeba)
 
 
