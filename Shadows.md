@@ -13,6 +13,8 @@ To enable shadows:
 
 ## Common Parameters
 
+> 📝 Note: a smooth penumbra can be achieved via either [Soft Shadows](./Soft-Shadows) or [Variance Shadow Maps](./Variance-Shadow-Maps-(VSM)).
+
 ### Shadow Ramp
 
 Shadow receivers use a ramp separate from the [global](./Global-Ramp) when applying shadows.
