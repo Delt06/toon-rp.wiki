@@ -81,6 +81,25 @@ Here we have two passes:
 
 ## Normals Smoothing
 
+![Disconnected Outlines](https://github.com/Delt06/toon-rp/assets/32465621/50706f1c-ab43-434b-aa13-09f63414a4e8)
+
+Depending on the model's geometry, there can be discontinuities within outlines. This is especially a problem for flat shaded low-poly models.
+
+Sometimes a solution might be as simple as smoothing normals in Unity: in import settings, change `Normals` to `Calculate` and set a high enough `Smooting Angle`:
+
+![Unity Smoothing](https://github.com/Delt06/toon-rp/assets/32465621/dcd0ec36-3b94-4d71-8669-25bfe6d7e1a7)
+
+This, however, alters the lighting the model receives, which might not be acceptable. To solve this, we can write smoothed normals to a different vertex attribute (UV2 or Tangents). This way we get both the original lighting and perfectly smooth normals. 
+
+> 📝 Note: Tangents should be used for skinned meshes, since Unity computes them as well during skinning (thus, we will have correct normals even after applying bone animation). This, however, interferes with normal mapping since it also required tangents. A more universal solution is to create a [Shader Graph](./Shader-Graph), where 
+
+Toon RP provides two ways to do it:
+
+- Model Post Processor:
+  - Add `=SmoothedNormals=` to the name of the model to mark it for smoothing;
+  - _Optionally:_ add `=UV=` or `=Tangents=` to specify the channel to write normals to;
+
+
 ## Vertex Color Paint
 
 
