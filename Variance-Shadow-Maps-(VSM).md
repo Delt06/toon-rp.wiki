@@ -23,8 +23,8 @@ To enable VSM, `Blur` should be set to any value other than `None` in the `Shado
 ### Blur Modes
 
 - `Box`: 2x2 blur with equal weights;
-- `Gaussian Low Quality`: a separable Gaussian blur 3 horizontal and vertical samples;
-- `Gaussian High Quality`: a separable Gaussian blur 5 horizontal and vertical samples.
+- `Gaussian Low Quality`: a separable Gaussian blur with 3 horizontal and vertical samples;
+- `Gaussian High Quality`: a separable Gaussian blur with 5 horizontal and vertical samples.
 
 ### Blur Scatter
 
