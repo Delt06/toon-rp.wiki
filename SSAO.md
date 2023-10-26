@@ -20,7 +20,7 @@ Parameters:
   - Example pattern texture: ![Pattern Texture](https://github.com/Delt06/toon-rp/assets/32465621/3fe2c105-8e3e-4863-a086-75ccf8546dc5)
 - `Pattern Scale`: UV used to sample the pattern is based on world-space position of a given pixel. Scale allows controlling the tiling of the pattern per-axis.
 
-> 💡 Tip: when using a pattern texture, resolution and ray count can be decreased since the pattern masks many noise/aliasing patterns.
+> 💡 Tip: when using a pattern texture, the resolution and kernel size can be decreased since the pattern masks many noise/aliasing patterns.
 
 | SSAO Off | SSAO On | SSAO On + Pattern |
 |-|-|-|
