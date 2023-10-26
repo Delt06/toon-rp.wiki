@@ -6,6 +6,8 @@ Soft Shadows can be enabled in the pipeline asset: `Shadows/VSM/Soft Shadows`.
 
 ## Options
 
+![Soft Shadows](https://github.com/Delt06/toon-rp/assets/32465621/f53b2e62-e42e-434e-9c71-892263965ccc)
+
 ### Quality
 
 - `Low` - 4 samples per-pixel;
@@ -25,7 +27,7 @@ Example outputs of each mode ([Temporal AA](https://github.com/Delt06/toon-rp/wi
 
 | Poisson | Poisson Stratified | Poisson Rotated |
 |-|-|-|
-| ![image](https://github.com/Delt06/toon-rp/assets/32465621/f53b2e62-e42e-434e-9c71-892263965ccc) | ![image](https://github.com/Delt06/toon-rp/assets/32465621/59825188-b1a8-4a9c-b471-17d3c2b7d00d) | ![image](https://github.com/Delt06/toon-rp/assets/32465621/29a1885f-5cb7-4e35-b688-79e726411399) | 
+| ![Poisson](https://github.com/Delt06/toon-rp/assets/32465621/f53b2e62-e42e-434e-9c71-892263965ccc) | ![Poisson Stratified](https://github.com/Delt06/toon-rp/assets/32465621/59825188-b1a8-4a9c-b471-17d3c2b7d00d) | ![Poisson Rotated](https://github.com/Delt06/toon-rp/assets/32465621/29a1885f-5cb7-4e35-b688-79e726411399) | 
 
 ### Early Bail
 
