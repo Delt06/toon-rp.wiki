@@ -33,13 +33,13 @@ The outlines are applied using an edge detection algorithm. Edges can be detecte
 
 #### Depth
 
-> 📝 Note: `Depth Filter` requires Depth Pre-Pass.
+> 📝 Note: `Depth Filter` requires [Depth Pre-Pass]((./Pre-Pass)).
 
 ![Depth Filter](https://github.com/Delt06/toon-rp/assets/32465621/1e83fecf-329f-40b6-9de5-206986af2c96)
 
 #### Normals
 
-> 📝 Note: `Normals Filter` requires Depth Normals Pre-Pass.
+> 📝 Note: `Normals Filter` requires [Depth Normals Pre-Pass]((./Pre-Pass)).
 
 ![Normals Filter](https://github.com/Delt06/toon-rp/assets/32465621/c871ee2b-51a5-468d-bfe6-b3326ac17e43)
 

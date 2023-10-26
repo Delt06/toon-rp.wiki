@@ -66,7 +66,7 @@ A basic unlit shader similar to `Toon RP/Unlit`.
 A shader for particles similar to `Toon RP/Particles/Unlit`.
 
 Graph settings:
-- `Soft Particles` - enables smooth fade when close to opaque geometry. **Requires Depth pre-pass.**. Activates the `Soft Particles Distance` and `Soft Particles Range` outputs.
+- `Soft Particles` - enables smooth fade when close to opaque geometry. **Requires [Depth Pre-Pass]((./Pre-Pass)).**. Activates the `Soft Particles Distance` and `Soft Particles Range` outputs.
 
 Fragment outputs:
 - `Soft Particles Distance` - how close to opaque geometry the fade should start

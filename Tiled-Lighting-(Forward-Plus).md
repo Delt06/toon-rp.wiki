@@ -14,7 +14,7 @@ To enable Tiled Lighting in Toon RP:
 - In the pipeline asset's `Camera Renderer` settings, ensure you have `Additional Lights` set to `Per Pixel`;
 - Enable `Tiled Lighting`.
 
-> 📝 Note: Tiled Lighting requires Depth Pre-Pass.
+> 📝 Note: Tiled Lighting requires [Depth Pre-Pass](./Pre-Pass).
 
 You can also configure the maximum number of lights that can be assigned to a tile: `Max Lights Per Tile`. Keep the number as low as possible to improve performance and video memory usage. However, reaching the limit in-game will introduce noticeable blocky artifacts.
 
