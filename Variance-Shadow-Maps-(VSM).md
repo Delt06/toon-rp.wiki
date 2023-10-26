@@ -1,6 +1,6 @@
 ## Motivation
 
-Variance Shadow Maps (VSM in short) is an alternative to [Percentage-Closer Filtering (PCF)](./Soft-Shadows), which are both used to achieve smooth penumbra.
+Variance Shadow Maps (VSM) is an alternative to [Percentage-Closer Filtering (PCF)](./Soft-Shadows), which are both used to achieve smooth penumbra.
 
 While PCF works by sampling the shadow map multiple times and averaging the result during lighting computation, VSM blurs the shadow map as a whole. Thus, VSM does not require any complex sampling during the main geometry pass.
 
