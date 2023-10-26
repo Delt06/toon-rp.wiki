@@ -2,7 +2,7 @@ Blob shadows are very performant circular shadows, which are projected on the XZ
 
 Because of their perspective, a high-quality picture can be achieved with a very low resolution shadow map.
 
-> 📝 Note: Blob Shadows support shadow ramp and pattern specified in the Toon RP pipeline asset.
+> 📝 Note: Blob Shadows support [shadow ramp and pattern](Shadows#common-parameters) specified in the Toon RP pipeline asset.
 
 ![Blob Shadows](https://github.com/Delt06/toon-rp/assets/32465621/9890917d-512e-4cb9-b50a-8cdd7de2c611)
 
