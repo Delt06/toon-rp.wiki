@@ -11,7 +11,7 @@ To enable shadows:
 
 > 📝 Note: this page describes the traditional approach for shadow maps. Toon RP also supports [Variance Shadow Maps](./Variance-Shadow-Maps-(VSM)) and [Blob Shadows](./Blob-Shadows).
 
-## Parameters
+## Common Parameters
 
 ### Shadow Ramp
 
@@ -29,7 +29,7 @@ Increasing `Max Distance` improves the general draw distance for shadows. Howeve
 
 A stylized pattern can be applied to shadows. The pattern is sampled using world space position. Tiling can be controlled via `Pattern Scale`.
 
-Example with pattern [[pattern picture]]:
+Example with pattern ![Pattern Texture](https://github.com/Delt06/toon-rp/assets/32465621/8cf80aaf-02bb-4769-a215-567703fd2d30) and scale (1, 0, 1):
 
-[[picture]]
+![Pattern Example](https://github.com/Delt06/toon-rp/assets/32465621/dd80e1b6-5b9d-460a-b5aa-5a1c100b2796)
 
