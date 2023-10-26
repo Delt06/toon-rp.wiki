@@ -5,7 +5,7 @@
 
 ## Effect
 
-![Inverted Hull Outline](https://github.com/Delt06/toon-rp/assets/32465621/fdd097ac-1b87-4170-a758-895ee3cf2a23)
+![Inverted Hull Outline](https://github.com/Delt06/toon-rp/assets/32465621/c294dad7-8fe8-45ae-902f-5f85dfe9c156)
 
 Inverted hull outlines work by rendering the geometry a second time with geometry inflated along normals and front face culling. This is a very cheap effect suitable even for mobile devices.
 
@@ -47,6 +47,41 @@ For more stylization, we can add slight noise to the thickness of the outlines. 
 |-|-|
 |![Noise Off](https://github.com/Delt06/toon-rp/assets/32465621/d52ccfb6-ad00-4ec8-9d86-cecdf3c8a46c)|![Noise On](https://github.com/Delt06/toon-rp/assets/32465621/ea0daa03-d6f7-4db2-bffa-3353e7718434)|
 
+### Normals Source
+
+Selects where to get the normals for outlines from. See [Normals Smoothing](#normals-smoothing) for more details.
+
+### Vertex Color Thickness Source
+
+Selects the vertex color channel for an extra thickness multiplier. This is useful when we want to vary the thickness inside a model, or completely prevent outlines on a particular piece of the model. This can be pained in any 3D modelling software or using the bundled [Vertex Color Paint](#vertex-color-paint).
+
+### Depth Bias
+
+An additional depth bias, which can prevent unwanted outlines "leaking" through geometry.
+
+### Max Distance and Distance Fade
+
+`Max Distance` control how far should the outlines be visible, `Distance Fade` - how smoothly should they fade out.
+
+Setting `Max Distance` to 0 disables the distance limit.
+
+### Camera Overrides
+
+When enabled, you can specify a custom field of view for rendering the outlines. Used when there are geometries rendering with a custom field of view (e.g., weapons in first person view), and we want to have outlines for them too.
+
+## Example Setup
+
+![Example](https://github.com/Delt06/toon-rp/assets/32465621/627bf696-a9cf-4a79-ac7c-b7d41415e5ef)
+
+![Example Configuration](https://github.com/Delt06/toon-rp/assets/32465621/4ed8c56b-1657-467d-8142-09a22acdea27)
+
+Here we have two passes: 
+- Thick, outer (stencil layer 7) and slightly noisy outlines;
+- Thin, inner (no stencil layer) outlines.
+
+## Normals Smoothing
+
+## Vertex Color Paint
 
 
 
