@@ -5,6 +5,8 @@
 
 ## Effect
 
+![Bloom](https://github.com/Delt06/toon-rp/assets/32465621/80afe14b-1636-4f57-88e5-02c0ac3268ca)
+
 Bloom detects bright areas of a picture and blurs their edges.
 
 Parameters:
