@@ -11,7 +11,7 @@ To enable shadows:
 
 > 📝 Note: this page describes the traditional approach for shadow maps. Toon RP also supports [Variance Shadow Maps](./Variance-Shadow-Maps-(VSM)) and [Blob Shadows](./Blob-Shadows).
 
-## Parameters
+## Common Parameters
 
 ### Shadow Ramp
 
