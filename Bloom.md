@@ -18,7 +18,7 @@ Parameters:
 - `Bicubic Upsampling`: a higher quality mode for bloom upsampling;
 - `Pattern`: applies a stylized (dotted) pattern to the bloom result.
 
-| Base Image | Bloom | Bloom with Pattern |
+| Bloom Off | Bloom On | Bloom On + Pattern |
 |-|-|-|
-| ![Base Image](https://github.com/Delt06/toon-rp/assets/32465621/32362b21-0177-4187-94c0-61b4cd70530e) | ![Bloom](https://github.com/Delt06/toon-rp/assets/32465621/9e5f4927-d7a0-47f5-b491-7415a887e5e4) | ![Bloom with Pattern](https://github.com/Delt06/toon-rp/assets/32465621/80afe14b-1636-4f57-88e5-02c0ac3268ca) | 
+| ![Bloom Off](https://github.com/Delt06/toon-rp/assets/32465621/32362b21-0177-4187-94c0-61b4cd70530e) | ![Bloom On](https://github.com/Delt06/toon-rp/assets/32465621/9e5f4927-d7a0-47f5-b491-7415a887e5e4) | ![Bloom On + Pattern](https://github.com/Delt06/toon-rp/assets/32465621/80afe14b-1636-4f57-88e5-02c0ac3268ca) | 
 
