@@ -26,6 +26,7 @@
 - [Post-Processing Stack](./Post‐Processing-Stack)
 - [Bloom](./Bloom)
 - [Screen-Space Outline](./Screen‐Space-Outline)
+- [SSAO](./SSAO)
 - [Sharpen](./Sharpen)
 
 <u>**Making Custom Shaders**</u>
