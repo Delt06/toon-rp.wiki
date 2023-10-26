@@ -27,6 +27,7 @@
 
 - [Post-Processing Stack](./Post‐Processing-Stack)
 - [Bloom](./Bloom)
+- [Inverted Hull Outline](./Inverted-Hull-Outline)
 - [Screen-Space Outline](./Screen‐Space-Outline)
 - [SSAO](./SSAO)
 - [Sharpen](./Sharpen)
