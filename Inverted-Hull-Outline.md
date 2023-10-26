@@ -91,14 +91,32 @@ Sometimes a solution might be as simple as smoothing normals in Unity: in import
 
 This, however, alters the lighting the model receives, which might not be acceptable. To solve this, we can write smoothed normals to a different vertex attribute (UV2 or Tangents). This way we get both the original lighting and perfectly smooth normals. 
 
+![Smooth Normals Written to a Different Channel](https://github.com/Delt06/toon-rp/assets/32465621/8747c25c-9b0f-4659-9e1d-d86f4d87ef06)
+
 > 📝 Note: Tangents should be used for skinned meshes, since Unity computes them as well during skinning (thus, we will have correct normals even after applying bone animation). This, however, interferes with normal mapping since it also required tangents. A more universal solution is to create a [Shader Graph](./Shader-Graph), which computes tangent vectors for normal mapping procedurally. However, it your game does not use normal maps, this is not necessary.
 
 Toon RP provides two ways to do it:
 
-- Model Post Processor:
-  - Add `=SmoothedNormals=` to the name of the model to mark it for smoothing;
-  - _Optionally:_ add `=UV=` or `=Tangents=` to specify the channel to write normals to;
+### Model Post Processor
 
+- Add `=SmoothedNormals=` to the name of the model to mark it for smoothing;
+- _Optionally:_ add `=UV=` or `=Tangents=` to specify the channel to write normals to;
+  - By default, the channel is UV for usual meshes and Tangents for skinned meshes;
+- _Optionally:_ specify a smoothing angle (e.g., `=SmoothedNormals=90` for 90 degrees).
+
+> Example name: `Horse_=SmoothedNormals=Tangents=`.
+
+A benefit of such approach is that if can change the model, new normals will be generated automatically on reimport.
+
+### Normals Smoothing Utility
+
+This is an Editor window accessible via `Window/Toon RP/Normals Smoothing Utility`.
+
+Specify the mesh, smoothing angle, channel, click `Compute Smoothed Normals`, and select a location to save a newly generated mesh.
+
+> 📝 Note: the source model should have `Read/Write` enabled in the import settings.
+
+![Normals Smoothing Utility](https://github.com/Delt06/toon-rp/assets/32465621/c3bfaaff-ccc4-4bce-bbe7-e3aba3f8dfdd)
 
 ## Vertex Color Paint
 
