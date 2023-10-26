@@ -7,6 +7,8 @@ Screen-Space Outline can work in two modes:
 
 > 📝 Note: Screen-Space Outlines do not apply any blur or anti-aliasing on their own. An anti-aliasing effect like [FXAA](https://github.com/Delt06/toon-rp/wiki/Anti‐Aliasing#fxaa) can help smoothing them out.
 
+![Screen-Space Outline](https://github.com/Delt06/toon-rp/assets/32465621/ae4ea40c-04cc-4cc3-b062-5fe5f2547802)
+
 ## Setup
 
 ### Default
@@ -20,8 +22,6 @@ Screen-Space Outline can work in two modes:
 - Go to your pipeline asset and add the newly created asset to the `Extensions` list.
 
 ## Effect
-
-![Screen-Space Outline](https://github.com/Delt06/toon-rp/assets/32465621/ae4ea40c-04cc-4cc3-b062-5fe5f2547802)
 
 ### Filters
 
