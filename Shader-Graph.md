@@ -7,6 +7,8 @@ The following graph types are implemented at the moment:
 - [Unlit](#unlit)
 - [Particles (Unlit)](#particles-unlit)
 
+![Shader Graph](https://github.com/Delt06/toon-rp/assets/32465621/83cd2645-a14a-4548-b7c6-f1d54c4837c2)
+
 ## How to Create
 
 To create a shader graph, right click in the `Project` window, select `Create/Shader Graph/Toon RP` and choose the required graph type.
