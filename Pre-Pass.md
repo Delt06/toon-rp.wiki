@@ -10,6 +10,8 @@ In the pipeline asset's `Camera Renderer` section, find `Pre-Pass Mode` and set 
 
 > 📝 Note: `Normals` and `Motion Vectors` always require `Depth`, therefore it is not possible to exclude it.
 
+## Automatic Requirements
+
 Some rendering extensions and post-processing passes may strictly require certain pre-pass modes. If your selected mode does not include the requirements, they will be added regardless and you will see a warning:
 
 [[warning picture]]
