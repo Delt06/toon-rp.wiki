@@ -17,6 +17,10 @@
 - [Anti-Aliasing](./Anti‐Aliasing)
 - [Render Scale](./Render-Scale)
 
+<u>**Various Pipeline Features**</u>
+
+- [Pre-Pass](./Pre-Pass)
+
 <u>**Post-Processing**</u>
 
 - [Post-Processing Stack](./Post‐Processing-Stack)
