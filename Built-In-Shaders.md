@@ -13,5 +13,5 @@
 
 - `Toon RP/Unlit`: a bare bones shader without lighting.
 - `Toon RP/Particles/Unlit`: a shader for particle rendering. Features:
-  - Soft Particles (require Depth Pre-Pass);
+  - Soft Particles (require [Depth Pre-Pass](./Pre-Pass));
   - Emission.
