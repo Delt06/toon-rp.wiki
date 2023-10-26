@@ -32,3 +32,7 @@
 <u>**Making Custom Shaders**</u>
 
 - [Shader Graph](./Shader-Graph)
+
+<u>**Debugging**</u>
+
+- [Debug Pass](./Debug-Pass)
