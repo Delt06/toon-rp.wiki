@@ -32,7 +32,7 @@ Used to make the blur more intensive. Higher values, however, introduce obvious 
 
 ### Blur Early Bail (Only With Gaussian High Quality)
 
-Full `Gaussian High Quality` takes 5 samples. If enabled `Blur Early Bail` makes it skip the remaining two if the average of the first two is below the provided threshold. The higher the threshold, the more values we skip, but it can also cause artifacting.
+Full `Gaussian High Quality` takes 5 samples. `Blur Early Bail` makes it skip the remaining two if the average of the first two is below the provided threshold. The higher the threshold, the more values we skip, but it can also cause artifacting.
 
 ### Light Bleeding Reduction
 
