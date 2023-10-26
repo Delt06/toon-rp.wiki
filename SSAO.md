@@ -7,6 +7,8 @@
 
 ## Effect
 
+![SSAO](https://github.com/Delt06/toon-rp/assets/32465621/dc03df40-093a-4e9f-9b77-abbb79692ca5)
+
 SSAO (Screen-Space Ambient Occlusion) simulates light not being able to pass into highly occluded areas of geometry.
 
 Parameters:
