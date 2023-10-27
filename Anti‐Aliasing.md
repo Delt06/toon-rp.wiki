@@ -25,3 +25,7 @@ Parameters:
 - `Modulation Factor`: weight of the previous frame when combined with the current one. Higher values result in less aliasing and better temporal stability but more ghosting artifacts.
 
 ![TAA](https://github.com/Delt06/toon-rp/assets/32465621/1c63699f-3e0f-46b1-8ca1-db53e207d5f0)
+
+## References
+
+- [Geeks 3D - Fast Approximate Anti-Aliasing (FXAA) Demo](https://www.geeks3d.com/20110405/fxaa-fast-approximate-anti-aliasing-demo-glsl-opengl-test-radeon-geforce/3/)
