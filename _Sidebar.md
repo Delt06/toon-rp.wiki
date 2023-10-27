@@ -22,6 +22,7 @@
 <u>**Various Pipeline Features**</u>
 
 - [Pre-Pass](./Pre-Pass)
+- [Render Objects](./Render-Objects)
 
 <u>**Post-Processing**</u>
 
