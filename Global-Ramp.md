@@ -45,3 +45,7 @@ Ramps are defined via the default Unity gradient editor.
 > 💡 Tip: crisp ramps are easier to construct using the `Fixed` gradient mode (as upposed to `Blend`).
 
 ![Ramp Generation Utility](https://github.com/Delt06/toon-rp/assets/32465621/ead8089b-5b27-4447-a846-7d4561d8413c)
+
+## References
+
+- [Ronja's tutorials - Partial Derivatives (fwidth)](https://www.ronja-tutorials.com/post/046-fwidth/)
