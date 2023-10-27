@@ -31,3 +31,7 @@ The off-screen transparency effect requires an additional, small, depth texture.
 
 The final performance is very scene-dependent, thus to pick an optimal mode, the options should be profiled on target devices.
 
+## Known Issues
+
+- Soft particles cause noticeable aliasing.
+
