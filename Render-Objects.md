@@ -1,5 +1,8 @@
 ## Setup
 
+In the project window, right click and select Create/Toon RP/Extensions/Render Objects.
+Go to your pipeline asset and add the newly created asset to the Extensions list.
+
 ## Usage
 
 `Render Objects` is used to create extra geometry passes with configurable render order, queue, layer mask, and light mode.
