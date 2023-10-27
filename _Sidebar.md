@@ -23,6 +23,7 @@
 
 - [Pre-Pass](./Pre-Pass)
 - [Render Objects](./Render-Objects)
+- [Off-Screen Transparency](./Off‐Screen-Transparency)
 
 <u>**Post-Processing**</u>
 
