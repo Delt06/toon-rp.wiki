@@ -33,6 +33,7 @@
 - [Screen-Space Outline](./Screen‐Space-Outline)
 - [SSAO](./SSAO)
 - [Sharpen](./Sharpen)
+- [Light Scattering](./Light-Scattering)
 
 <u>**Making Custom Shaders**</u>
 
