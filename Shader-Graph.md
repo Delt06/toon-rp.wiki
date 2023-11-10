@@ -26,6 +26,7 @@ Graph settings:
 - `Depth Write` - `Auto`/`Force Enabled`/`Force Disabled`
 - `Depth Test`
 - `Alpha Clipping`
+- `Alpha To Coverage` - [AlphaToMask](https://docs.unity3d.com/Manual/SL-AlphaToMask.html)
 - `Control Outlines Stencil Layer` - enables `Outlines Stencil Layer` in material inspector, used to prevent inner outlines (applicable to [Inverted Hull Outlines](https://github.com/Delt06/toon-rp/wiki/Inverted-Hull-Outlines))
 - `Fog`
 - `Cast Shadows`
@@ -97,6 +98,11 @@ Outputs:
 
 Unsupported nodes:
 - ...
+
+## References
+
+- [Unity - Manual: ShaderLab command: AlphaToMask](https://docs.unity3d.com/Manual/SL-AlphaToMask.html)
+
 
 
 
