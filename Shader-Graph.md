@@ -30,6 +30,7 @@ Graph settings:
 - `Control Outlines Stencil Layer` - enables `Outlines Stencil Layer` in material inspector, used to prevent inner outlines (applicable to [Inverted Hull Outlines](https://github.com/Delt06/toon-rp/wiki/Inverted-Hull-Outlines))
 - `Fog`
 - `Cast Shadows`
+- `Ignored Pre-Passes` - specify the [pre-passes](./Pre-Pass) to **exclude** from generation
 
 Fragment outputs:
 - `Albedo` - Color
