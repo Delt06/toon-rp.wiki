@@ -27,7 +27,8 @@ Add `Blob Shadow Renderer` components to all shadow casting geometries and confi
 
 ### 4. Tweak Parameters
 
-Tweak `Threshold`, `Smoothness`, `Mode`, and `Saturation` to achieve the desired look.
+- Set the desired shape of the renderer (`Shadow Type`).
+- Tweak `Threshold`, `Smoothness`, `Mode`, and `Saturation` to achieve the desired look.
 
 ## Modes
 
@@ -42,3 +43,14 @@ Blob shadow modes define how blobs should blend with one another on intersection
 Shadows "merge" when getting close.
 
 ![Meta Balls Mode](https://github.com/Delt06/toon-rp/assets/32465621/902922a4-6dc9-422b-8fbd-901dc5eb4956)
+
+## Shadow Type
+
+Blob shadows can be of various shapes:
+
+- Circle
+- Square
+- Baked
+  - To bake a shadow of a model, go to the Project window, right click and select `Create/Toon RP/Baked Blob Shadow`.
+  - Specify a model (or a prefab) to bake, configure parameters, and click `Apply`.
+  - The resulting asset can be used as a texture in the `Blob Shadow Renderer/Baked Shadow Texture`.
