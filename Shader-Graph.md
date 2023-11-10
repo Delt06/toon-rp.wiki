@@ -47,6 +47,7 @@ Graph settings:
 - `Receive Shadows`
 - `Override Ramp` - enables control over threshold and smoothness in the fragment shader (for diffuse, specular, and rim separately)
 - `Specular` - enables specular lighting
+- `Additional Lights Specular` - enables specular lighting for additional lights
 - `Rim` - enables rim (fresnel) lighting
 - `Environment Lighting`
 - `Fragment Normal Space` - `Tangent`/`Object`/`World` - changes the space of the `Normal` input in the fragment stage
