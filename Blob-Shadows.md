@@ -51,6 +51,23 @@ Blob shadows can be of various shapes:
 - Circle
 - Square
 - Baked
-  - To bake a shadow of a model, go to the Project window, right click and select `Create/Toon RP/Baked Blob Shadow`.
-  - Specify a model (or a prefab) to bake, configure parameters, and click `Apply`.
-  - The resulting asset can be used as a texture in the `Blob Shadow Renderer/Baked Shadow Texture`.
+
+### Baked Blob Shadows
+
+Prefabs' shadows can be baked into textures, which can then be used to define the shadow of a blob shadow. To bake a shadow of a model:
+- Go to the Project window, right click and select `Create/Toon RP/Baked Blob Shadow`;
+- Specify a model (or a prefab) to bake, configure parameters, and click `Apply`.
+
+![Baked Blob Shadow](https://github.com/Delt06/toon-rp/assets/32465621/bf5204ce-73a4-4638-8b10-f2e53437d411)
+
+Toon RP requres all baked blob shadow to be packed in a single atlas, which is specified in the pipeline asset. To create such an atlas:
+- Go to the Project window, right click and select `Create/Toon RP/Baked Blob Shadow Atlas`;
+- Specify textures, configure parameters, and click `Apply`.
+- Assign the created atlas inside the Toon RP Pipeline Asset: `Shadows/Blobs/Baked Shadow Atlas`
+
+![Baked Shadow Atlas](https://github.com/Delt06/toon-rp/assets/32465621/3fb09ea8-c059-445a-a7ad-3715028e87f7)
+![Baked Shadow Atlas Inside Pipeline Asset](https://github.com/Delt06/toon-rp/assets/32465621/019b7bc5-92f0-455a-8436-b05675e08a53)
+
+Then, in the Blob Shadow Renderer, select Shadow Type `Baked` and input the index of the baked shadow in the atlas. Textures are indexed in the same order as they are set in the atlas' `Source Textures`.
+
+![Setting Texture Index](https://github.com/Delt06/toon-rp/assets/32465621/348e4292-7ced-4452-a61c-849641d8070c)
