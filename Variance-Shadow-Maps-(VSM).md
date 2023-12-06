@@ -16,7 +16,7 @@ Generally, VSM is more expensive. But since it requires less resolution to fight
 
 ## Setup
 
-To enable VSM, `Blur` should be set to any value other than `None` in the `Shadows/VSM` sub-section of the pipeline asset.
+To enable VSM, `Blur` should be set to any value other than `None` in the `Shadows/Shadow Maps` sub-section of the pipeline asset.
 
 ## Parameters
 
