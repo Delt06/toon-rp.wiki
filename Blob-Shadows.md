@@ -23,7 +23,7 @@ For shadow receivers' materials:
 
 ### 3. Preparing Casters
 
-Add `Blob Shadow Renderer` components to all shadow casting geometries and configure their radii.
+Add `Blob Shadow Renderer` components to all shadow casting geometries and configure their sizes and other shape parameters.
 
 ### 4. Tweak Parameters
 
