@@ -6,6 +6,8 @@ In the Toon RP pipeline asset's `Camera Renderer` section, find `Additional Ligh
 
 > 📝 Note: this page describes the traditional approach for additional lights. Toon RP also provides an option of [Fake Additional Lights](./Fake-Additional-Lights).
 
+> ⚠️ Warning: additional lights have a limit of 4 lights per object.
+
 ## Modes
 
 ### Per Pixel
