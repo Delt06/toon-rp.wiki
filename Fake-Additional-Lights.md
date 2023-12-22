@@ -1,5 +1,7 @@
 Similarly to [Blob Shadows](./Blob-Shadows), this extension implements a more performant approach of rendering lights from the top-down perspective.
 
+![Fake Additional Lights](https://github.com/Delt06/toon-rp/assets/32465621/ce57e040-1f9d-487d-971f-765cf4f5e034)
+
 ## Setup
 
 > 📝 Note: Fake Additional Lights are **NOT** integrated into the built-in shaders. It requires using custom shaders (e.g., via Shader Graph).
@@ -9,6 +11,8 @@ Similarly to [Blob Shadows](./Blob-Shadows), this extension implements a more pe
 - Create or open a new Default Shader Graph (`Create/Shader Graph/Toon RP/Default Shader Graph`).
 - Add a `ToonRPFakeAdditionalLightsSubGraph` node, multiply the result by the main color, and plug into `Emission`.
 - Add dynamic lights to the scene.
+
+![Fake Additional Lights - Shader Graph](https://github.com/Delt06/toon-rp/assets/32465621/b55c9fe5-b2f1-46e3-9e7d-552d0a4e8edb)
 
 ## Light Types
 
