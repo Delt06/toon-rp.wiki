@@ -13,6 +13,7 @@
 - [Additional Lights](./Additional-Lights)
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
 - [Blob Shadows](./Blob-Shadows)
+- [Fake Additional Lights](./Fake-Additional-Lights)
 
 <u>**Render Quality**</u>
 
