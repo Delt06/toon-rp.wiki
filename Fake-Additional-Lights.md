@@ -1,5 +1,7 @@
 Similarly to [Blob Shadows](./Blob-Shadows), this extension implements a more performant approach of rendering lights from the top-down perspective.
 
+While limited to the top-down perspective and providing worse quality, Fake Additional Lights perform faster and do not have the per-object light limit.
+
 ![Fake Additional Lights](https://github.com/Delt06/toon-rp/assets/32465621/ce57e040-1f9d-487d-971f-765cf4f5e034)
 
 ## Setup
