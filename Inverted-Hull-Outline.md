@@ -65,6 +65,10 @@ An additional depth bias, which can prevent unwanted outlines "leaking" through 
 
 Setting `Max Distance` to 0 disables the distance limit.
 
+### Pre Pass Ignore Mask
+
+By default, inverted hull outlines are also rendered during all [pre-passes](./Pre-Pass). If an outline pass needs to be excluded from some of them, it can be specified in this mask.
+
 ### Camera Overrides
 
 When enabled, you can specify a custom field of view for rendering the outlines. Used when there are geometries rendering with a custom field of view (e.g., weapons in first person view), and we want to have outlines for them too.

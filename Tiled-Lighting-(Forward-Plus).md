@@ -24,5 +24,8 @@ You can also configure the maximum number of lights that can be assigned to a ti
 
 ## Known Issues
 
-- Tiled Lighting does not support orthographic cameras yet [[#125](https://github.com/Delt06/toon-rp/issues/125)].
 - Having a [crisp anti-aliased global ramp](Global-Ramp#crisp-anti-aliased) may introduce artifacts.
+
+## References
+
+- [Forward vs Deferred vs Forward+ Rendering with DirectX 11](https://www.3dgep.com/forward-plus/)

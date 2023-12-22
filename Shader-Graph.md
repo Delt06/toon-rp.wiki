@@ -26,15 +26,20 @@ Graph settings:
 - `Depth Write` - `Auto`/`Force Enabled`/`Force Disabled`
 - `Depth Test`
 - `Alpha Clipping`
+- `Alpha To Coverage` - [AlphaToMask](https://docs.unity3d.com/Manual/SL-AlphaToMask.html)
 - `Control Outlines Stencil Layer` - enables `Outlines Stencil Layer` in material inspector, used to prevent inner outlines (applicable to [Inverted Hull Outlines](https://github.com/Delt06/toon-rp/wiki/Inverted-Hull-Outlines))
 - `Fog`
+- `Custom Fog` - adds an overlay color, which can be used for fog-like effects. It is blended on top of the output color via `Custom Fog Factor` and `Custom Fog Color`).
 - `Cast Shadows`
+- `Ignored Pre-Passes` - specify the [pre-passes](./Pre-Pass) to **exclude** from generation
 
 Fragment outputs:
 - `Albedo` - Color
 - `Emission` - HDR Color
 - `Alpha` - Float
 - `Alpha Clip Threshold` - Float
+- `Custom Fog Factor` - Float
+- `Custom Fog Color` - Color
 
 Built-in material properties:
 - `Outlines Stencil Layer`
@@ -47,6 +52,7 @@ Graph settings:
 - `Receive Shadows`
 - `Override Ramp` - enables control over threshold and smoothness in the fragment shader (for diffuse, specular, and rim separately)
 - `Specular` - enables specular lighting
+- `Additional Lights Specular` - enables specular lighting for additional lights
 - `Rim` - enables rim (fresnel) lighting
 - `Environment Lighting`
 - `Fragment Normal Space` - `Tangent`/`Object`/`World` - changes the space of the `Normal` input in the fragment stage
@@ -95,7 +101,12 @@ Outputs:
 ## Known Issues
 
 Unsupported nodes:
-- `Scene Color`: [#136](https://github.com/Delt06/toon-rp/issues/136)
+- ...
+
+## References
+
+- [Unity - Manual: ShaderLab command: AlphaToMask](https://docs.unity3d.com/Manual/SL-AlphaToMask.html)
+
 
 
 

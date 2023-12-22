@@ -23,6 +23,8 @@
 <u>**Various Pipeline Features**</u>
 
 - [Pre-Pass](./Pre-Pass)
+- [Render Objects](./Render-Objects)
+- [Off-Screen Transparency](./Off‐Screen-Transparency)
 
 <u>**Post-Processing**</u>
 
@@ -32,6 +34,7 @@
 - [Screen-Space Outline](./Screen‐Space-Outline)
 - [SSAO](./SSAO)
 - [Sharpen](./Sharpen)
+- [Light Scattering](./Light-Scattering)
 
 <u>**Making Custom Shaders**</u>
 

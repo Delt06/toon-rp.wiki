@@ -30,3 +30,12 @@ Inside the Project window, right click and select `Create/Rendering/Toon Render 
 ### 3. Set the pipeline asset
 
 Go to `Edit/Project Settings/Graphics` and set the field `Scriptable Render Pipeline Settings` with the newly created pipeline asset.
+
+## Older Unity Versions
+
+> 📝 Note: package versions for older Unity versions are stored on separated branches. Once a branch is created, new functionality is not added there.
+
+To install the package for an older Unity version, please refer the instructions in the version's branch README:
+
+- [2021.3](https://github.com/Delt06/toon-rp/tree/unity-2021-3#installation)
+

@@ -2,8 +2,8 @@
 
 To enable shadows:
 
-- In the pipeline asset's `Shadows` section, set `Mode` to `Vsm`;
-- Ensure the `Directional` toggle in `Shadows/VSM` is enabled;
+- In the pipeline asset's `Shadows` section, set `Mode` to `Shadow Mapping`;
+- Ensure the `Directional` toggle in `Shadows/Shadow Maps` is enabled;
 - Ensure the main (directional) light on the scene is:
   - enabled;
   - `Mode` is set to `Realtime` or `Mixed`;
