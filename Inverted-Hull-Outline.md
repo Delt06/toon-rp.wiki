@@ -49,7 +49,7 @@ For more stylization, we can add slight noise to the thickness of the outlines. 
 
 ### Override Material
 
-Provide a custom material here. Apart from code, they can be create via [Shader Graph](./Shader-Graph#inverted-hull-outlines)
+If needed, provide a custom material here. Custom outline shaders can be creatd via [Shader Graph](./Shader-Graph#inverted-hull-outlines) or manually through code.
 
 ### Normals Source
 
