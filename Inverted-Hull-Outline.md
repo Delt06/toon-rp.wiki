@@ -47,6 +47,10 @@ For more stylization, we can add slight noise to the thickness of the outlines. 
 |-|-|
 |![Noise Off](https://github.com/Delt06/toon-rp/assets/32465621/d52ccfb6-ad00-4ec8-9d86-cecdf3c8a46c)|![Noise On](https://github.com/Delt06/toon-rp/assets/32465621/ea0daa03-d6f7-4db2-bffa-3353e7718434)|
 
+### Override Material
+
+Provide a custom material here. Apart from code, they can be create via [Shader Graph](./Shader-Graph#inverted-hull-outlines)
+
 ### Normals Source
 
 Selects where to get the normals for outlines from. See [Normals Smoothing](#normals-smoothing) for more details.
