@@ -6,6 +6,7 @@ The following graph types are implemented at the moment:
 - [Default](#default)
 - [Unlit](#unlit)
 - [Particles (Unlit)](#particles-unlit)
+- [Inverted Hull Outlines](#inverted-hull-outlines)
 
 ![Shader Graph](https://github.com/Delt06/toon-rp/assets/32465621/83cd2645-a14a-4548-b7c6-f1d54c4837c2)
 
@@ -79,6 +80,13 @@ Graph settings:
 Fragment outputs:
 - `Soft Particles Distance` - how close to opaque geometry the fade should start
 - `Soft Particles Range` - the smoothness of the soft particles fade
+
+### Inverted Hull Outlines
+
+A shader graph type for overriding materials of [Inverted Hull Outline](./Inverted-Hull-Outline).
+
+Vertex outputs:
+- `Outline Thickness` - extra multiplier for outline thickness.
 
 ## Built-In Custom Nodes
 
