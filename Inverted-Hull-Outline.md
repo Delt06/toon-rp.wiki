@@ -53,7 +53,9 @@ Selects where to get the normals for outlines from. See [Normals Smoothing](#nor
 
 ### Vertex Color Thickness Source
 
-Selects the vertex color channel for an extra thickness multiplier. This is useful when we want to vary the thickness inside a model, or completely prevent outlines on a particular piece of the model. This can be pained in any 3D modelling software or using the bundled [Vertex Color Paint](#vertex-color-paint).
+> 📝 Note: this option was removed in favor of overriden materials. To vary thickness based on vertex color, create an Inverted Hull Outline shader graph and provide the necessary logic for the `Outline Thickness` vertex output.
+
+This is useful when we want to vary the thickness inside a model, or completely prevent outlines on a particular piece of the model. This can be pained in any 3D modelling software or using the bundled [Vertex Color Paint](#vertex-color-paint).
 
 ### Depth Bias
 
