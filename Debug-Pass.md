@@ -11,9 +11,6 @@
 
 Visualizes the number of lights put in each tile after light culling.
 
-- `Show Opaque`: displays the visible lights for opaque geometry as a green-red gradient. Green means fewer lights, red - more lights.
-- `Show Transparent`: displays the visible lights for transparent geometry with blur color. The brighter the blur, the more lights a tile has.
-
 ![Tiled Lighting](https://github.com/Delt06/toon-rp/assets/32465621/2dd71f78-7591-4807-a6b8-d3a0bfbea75d)
 
 ### Depth
