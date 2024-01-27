@@ -4,6 +4,10 @@
 - [Built-In Shaders](./Built-In-Shaders)
 - [General Limitations](./General-Limitations)
 
+<u>**Platform Support**</u>
+
+- [XR](./XR)
+
 <u>**Lighting and Shadows**</u>
 
 - [Global Ramp](./Global-Ramp)
