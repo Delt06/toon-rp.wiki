@@ -7,7 +7,7 @@ This following is the list of exclusions: features that are either not supported
 - Multipass Stereo Rendering
 - Multi-camera setup
 - Partial camera viewport support
-- [Temporal AA](./Tiled-Lighting-(Forward-Plus))
-- Motion Vectors Pre-Pass
-- Tiled Lighting
+- [Temporal AA](./Anti‐Aliasing#taa)
+- [Motion Vectors Pre-Pass](./Pre-Pass)
+- [Tiled Lighting](./Tiled-Lighting-(Forward-Plus))
 
