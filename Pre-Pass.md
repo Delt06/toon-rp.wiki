@@ -18,3 +18,10 @@ In the pipeline asset's `Camera Renderer` section, find `Pre-Pass Mode` and set 
 Some rendering extensions and post-processing passes may strictly require certain pre-pass modes. If your selected mode does not include the requirements, they will be added regardless and you will see a warning:
 
 ![Warning](https://github.com/Delt06/toon-rp/assets/32465621/0f340892-71f9-4843-a62b-7e34a2055f17)
+
+## Depth Copy
+
+Depth pre-pass is automatically optimized to a simple depth copy if all of the following conditions are met:
+- Effective Mode is `Depth`;
+- Earliest event when depth is required is `AfterOpaque`.
+
