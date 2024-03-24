@@ -20,7 +20,7 @@
 - [Anti-Aliasing](./Anti‐Aliasing)
 - [Render Scale](./Render-Scale)
 
-<u>**Various Pipeline Features**</u>
+<u>**Miscellaneous**</u>
 
 - [Pre-Pass](./Pre-Pass)
 - [Render Objects](./Render-Objects)
