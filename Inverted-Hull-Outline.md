@@ -47,13 +47,19 @@ For more stylization, we can add slight noise to the thickness of the outlines. 
 |-|-|
 |![Noise Off](https://github.com/Delt06/toon-rp/assets/32465621/d52ccfb6-ad00-4ec8-9d86-cecdf3c8a46c)|![Noise On](https://github.com/Delt06/toon-rp/assets/32465621/ea0daa03-d6f7-4db2-bffa-3353e7718434)|
 
+### Override Material
+
+If needed, provide a custom material here. Custom outline shaders can be creatd via [Shader Graph](./Shader-Graph#inverted-hull-outlines) or manually through code.
+
 ### Normals Source
 
 Selects where to get the normals for outlines from. See [Normals Smoothing](#normals-smoothing) for more details.
 
 ### Vertex Color Thickness Source
 
-Selects the vertex color channel for an extra thickness multiplier. This is useful when we want to vary the thickness inside a model, or completely prevent outlines on a particular piece of the model. This can be pained in any 3D modelling software or using the bundled [Vertex Color Paint](#vertex-color-paint).
+> 📝 Note: this option was removed in favor of overriden materials. To vary thickness based on vertex color, create an Inverted Hull Outline shader graph and provide the necessary logic for the `Outline Thickness` vertex output.
+
+This is useful when we want to vary the thickness inside a model, or completely prevent outlines on a particular piece of the model. This can be pained in any 3D modelling software or using the bundled [Vertex Color Paint](#vertex-color-paint).
 
 ### Depth Bias
 

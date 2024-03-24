@@ -17,7 +17,6 @@ Parameters:
 - `Max Iterations`: bloom performs blurring in several steps, each of them halves the resolution. Reducing it to a low value like 4 improves performance but can also cause flickering artifacts.
 - `Resolution Factor`: reduces the resolution used for the overall effect;
 - `Downsample Limit`: minimum texture size for blur steps;
-- `Bicubic Upsampling`: a higher quality mode for bloom upsampling;
 - `Pattern`: applies a stylized (dotted) pattern to the bloom result.
 
 | Bloom Off | Bloom On | Bloom On + Pattern |
