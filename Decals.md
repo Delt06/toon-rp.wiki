@@ -4,7 +4,7 @@
 
 Decals in Toon RP require setting up a custom shader. The following are instructions for Shader Graph:
 - Create a new Default/Unlit shader graph (`Create/Shader Graph/Toon RP` -> `Default Shader Graph` or `Unlit Shader Graph`).
-- In Graph Settings, set `Surface Type` to `Transparent`.
+- In Graph Settings, set `Surface Type` to `Transparent` and disable `Cast Shadows`.
 - Create the following setup:
  - `Toon RP Decal Space UV SubGraph` provides UV, which we use to sample a texture.
  - Pass the resulting color and alpha to the corresponding inputs of the Fragment stage.
