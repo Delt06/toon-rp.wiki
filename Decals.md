@@ -7,9 +7,11 @@ Decals in Toon RP require setting up a custom shader. The following are instruct
 - In Graph Settings, set `Surface Type` to `Transparent` and disable `Cast Shadows`.
 - Create the following setup:
  - `Toon RP Decal Space UV SubGraph` provides UV, which we use to sample a texture.
- - Pass the resulting color and alpha to the corresponding inputs of the Fragment stage.
+ - Pass the resulting color and alpha to the corresponding inputs of the fragment stage.
+ - (For Default Shader Graph) Pass `PositionWS` from the decal node to the fragment output.
 
-![image](https://github.com/Delt06/toon-rp/assets/32465621/e1a8258e-ffbf-48e5-8e75-ebd7c100e20a)
+
+![image](https://github.com/Delt06/toon-rp/assets/32465621/e2e1e7cc-8a87-4c69-bde0-87ecaab73c06)
 
 The next step is to setup a decal GameObject:
 - Create `3D Object/Cube`.
