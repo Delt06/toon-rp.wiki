@@ -2,3 +2,33 @@
 
 ## Setup
 
+Decals in Toon RP require setting up a custom shader. The following are instructions for Shader Graph:
+- Create a new Default/Unlit shader graph (`Create/Shader Graph/Toon RP` -> `Default Shader Graph` or `Unlit Shader Graph`).
+- In Graph Settings, set `Surface Type` to `Transparent`.
+- Create the following setup:
+ - `Toon RP Decal Space UV SubGraph` provides UV, which we use to sample a texture.
+ - Pass the resulting color and alpha to the corresponding inputs of the Fragment stage.
+
+![image](https://github.com/Delt06/toon-rp/assets/32465621/e1a8258e-ffbf-48e5-8e75-ebd7c100e20a)
+
+The next step is to setup a decal GameObject:
+- Create `3D Object/Cube`.
+- Remove the collider component.
+- Setup the decals size (Scale) and rotation:
+ - The decal is projected onto the XY size along the Z axis (local forward direction/blue arrow).
+
+![image](https://github.com/Delt06/toon-rp/assets/32465621/0ffcbd98-8251-4268-acca-1f82213c05c3)
+
+
+![image](https://github.com/Delt06/toon-rp/assets/32465621/62a0bdf7-9950-4101-bd37-56911e913d45)
+
+## Options
+
+### Option 1
+
+...
+
+### Option 2
+
+...
+
