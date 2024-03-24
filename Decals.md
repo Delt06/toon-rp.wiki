@@ -1,6 +1,6 @@
 ## Setup
 
-> 📝 Note: regardless of the options, decals require [Depth Pre-Pass](./Pre-Pass).
+> 📝 Note: decals require [Depth Pre-Pass](./Pre-Pass) in their minimal implementation.
 
 Decals in Toon RP require setting up a custom shader. The following are instructions for Shader Graph:
 - Create a new Default/Unlit shader graph (`Create/Shader Graph/Toon RP` -> `Default Shader Graph` or `Unlit Shader Graph`).
