@@ -1,6 +1,6 @@
-
-
 ## Setup
+
+> 📝 Note: regardless of the options, decals require [Depth Pre-Pass](./Pre-Pass).
 
 Decals in Toon RP require setting up a custom shader. The following are instructions for Shader Graph:
 - Create a new Default/Unlit shader graph (`Create/Shader Graph/Toon RP` -> `Default Shader Graph` or `Unlit Shader Graph`).
@@ -26,9 +26,12 @@ The next step is to setup a decal GameObject:
 
 ## Options
 
-### Option 1
+### Correct Normals for Lighting
 
-...
+> 📝 Note: Requires [Normals Pre-Pass](./Pre-Pass).
+
+- In Graph Settings, set `Fragment Normal Space` to `World`.
+- Add a `Toon RP Scene Normals SubGraph` node and pass its result to the `Normal (World Space)` fragment output.
 
 ### Option 2
 
