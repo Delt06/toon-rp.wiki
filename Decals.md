@@ -47,6 +47,15 @@ To avoid projecting decals onto steep surfaces, setup angle clipping:
 
 ![image](https://github.com/Delt06/toon-rp/assets/32465621/9756f0a2-9851-43ea-a782-f94974919b47)
 
+### Layering
 
-...
+To mimic the behavior of URP's [Rendering Layers](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/renderer-feature-decal.html#use-rendering-layers), one could use Stencil Buffer. The exact implementation is very project-dependent, therefore Toon RP does not provide a built-in option. An implementation might look like this:
+
+- Render the decal-receiving layer (e.g., a terrain) with a certain stencil bit set.
+- Render the rest of the opaque geometry setting the bit to 0.
+- Render decals with stencil test: pass only pixels where the stencil bit is set.
+
+> 📝 Note: enable `Control Stencil` in a Shader Graph's `Graph Inspector` to allow controlling stencil values per-material.
+
+
 
