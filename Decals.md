@@ -4,12 +4,14 @@
 
 Decals in Toon RP require setting up a custom shader. The following are instructions for Shader Graph:
 - Create a new Default/Unlit shader graph (`Create/Shader Graph/Toon RP` -> `Default Shader Graph` or `Unlit Shader Graph`).
-- In Graph Settings, set `Surface Type` to `Transparent` and disable `Cast Shadows`.
+- In Graph Settings:
+ - Set `Surface Type` to `Transparent`;
+ - Disable `Cast Shadows`;
+ - Enable `Alpha Clipping`.
 - Create the following setup:
  - `Toon RP Decal Space UV SubGraph` provides UV, which we use to sample a texture.
  - Pass the resulting color and alpha to the corresponding inputs of the fragment stage.
  - (For Default Shader Graph) Pass `PositionWS` from the decal node to the fragment output.
-
 
 ![image](https://github.com/Delt06/toon-rp/assets/32465621/e2e1e7cc-8a87-4c69-bde0-87ecaab73c06)
 
@@ -33,7 +35,18 @@ The next step is to setup a decal GameObject:
 - In Graph Settings, set `Fragment Normal Space` to `World`.
 - Add a `Toon RP Scene Normals SubGraph` node and pass its result to the `Normal (World Space)` fragment output.
 
-### Option 2
+### Angle Clip
+
+> 📝 Note: requires [Normals Pre-Pass](./Pre-Pass).
+
+To avoid projecting decals onto steep surfaces, setup angle clipping:
+
+- Add a `Toon RP Decal Angle Clip Value SubGraph` node, add its result with the `ClipValue` output of the `Toon RP Decal Space UV SubGraph`.
+- Pass the addition result to `Toon RP Decal Alpha Clip Value SubGraph`.
+- Multiply the output with the texture alpha and pass the result to the `Alpha` fragment output.
+
+![image](https://github.com/Delt06/toon-rp/assets/32465621/9756f0a2-9851-43ea-a782-f94974919b47)
+
 
 ...
 
