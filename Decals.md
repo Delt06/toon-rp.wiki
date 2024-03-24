@@ -28,7 +28,7 @@ The next step is to setup a decal GameObject:
 
 ### Correct Normals for Lighting
 
-> 📝 Note: Requires [Normals Pre-Pass](./Pre-Pass).
+> 📝 Note: requires [Normals Pre-Pass](./Pre-Pass).
 
 - In Graph Settings, set `Fragment Normal Space` to `World`.
 - Add a `Toon RP Scene Normals SubGraph` node and pass its result to the `Normal (World Space)` fragment output.
