@@ -2,7 +2,7 @@ Welcome to the Toon RP Wiki!
 
 You can navigate it using the sidebar on the right.
 
-> 🔨 Toon RP is developed and verified with Unity 2021.3.15f1 LTS and Core RP Library v12.1.8.
+> 🔨 Toon RP is developed and verified with Unity 2022.3.12f1 LTS and Core RP Library v14.0.9.
 
 ## Installation
 
