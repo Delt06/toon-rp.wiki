@@ -15,6 +15,7 @@
 - [Variance Shadow Maps (VSM)](./Variance-Shadow-Maps-(VSM))
 - [Soft Shadows](./Soft-Shadows)
 - [Additional Lights](./Additional-Lights)
+- [Additional Light Shadows](./Additional-Light-Shadows)
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
 - [Blob Shadows](./Blob-Shadows)
 - [Fake Additional Lights](./Fake-Additional-Lights)
