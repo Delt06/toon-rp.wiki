@@ -18,6 +18,7 @@
 - [Tiled Lighting (Forward+)](./Tiled-Lighting-(Forward-Plus))
 - [Blob Shadows](./Blob-Shadows)
 - [Fake Additional Lights](./Fake-Additional-Lights)
+- [Baked Lighting](./Baked-Lighting)
 
 <u>**Render Quality**</u>
 
