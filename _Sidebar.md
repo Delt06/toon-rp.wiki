@@ -40,6 +40,7 @@
 - [Inverted Hull Outline](./Inverted-Hull-Outline)
 - [Screen-Space Outline](./Screen‐Space-Outline)
 - [SSAO](./SSAO)
+- [Motion Blur](./Motion-Blur)
 - [Sharpen](./Sharpen)
 - [Light Scattering](./Light-Scattering)
 
