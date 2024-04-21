@@ -5,7 +5,7 @@
 
 Applies per-object motion blur to the picture.
 
-<<gif here>>
+![Motion Blur](https://github.com/Delt06/toon-rp/assets/32465621/69faa2f6-dfef-4f63-8171-99ddd1f7b9bd)
 
 ## References
 
