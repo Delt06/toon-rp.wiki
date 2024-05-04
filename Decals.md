@@ -10,10 +10,11 @@ Decals in Toon RP require setting up a custom shader. The following are instruct
  - Enable `Alpha Clipping`.
 - Create the following setup:
  - `Toon RP Decal Space UV SubGraph` provides UV, which we use to sample a texture.
- - Pass the resulting color and alpha to the corresponding inputs of the fragment stage.
+ - Pass `Clip Value` decal node output through a `Toon RP Decal Alpha Clip Value SubGraph` and multiply texture alpha with the result.
+ - Plug the resulting color and alpha to the corresponding inputs of the fragment stage.
  - (For Default Shader Graph) Pass `PositionWS` from the decal node to the fragment output.
 
-![image](https://github.com/Delt06/toon-rp/assets/32465621/e2e1e7cc-8a87-4c69-bde0-87ecaab73c06)
+![image](https://github.com/Delt06/toon-rp/assets/32465621/eaa17655-65c6-4557-9453-e3a038b9d637)
 
 The next step is to setup a decal GameObject:
 - Create `3D Object/Cube`.
